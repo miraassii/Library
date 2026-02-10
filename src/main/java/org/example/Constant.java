@@ -8,31 +8,37 @@ public class Constant
             ========================================
             Available Commands:
             
-            1. add book {name} {author} {qty}
-               - Add a new book to the system
+            • add <name> <author> <quantity>
+              Add a new book to the system
+              Example: add "Harry Potter" "J.K. Rowling" 5
             
-            2. remove book {name}
-               - Remove a book from the system
+            • remove <name>
+              Remove a book from the system
+              Example: remove "Harry Potter"
             
-            3. buy book {name}
-               - Purchase a book (decreases quantity by 1)
+            • buy <name>
+              Purchase a book (decreases quantity by 1)
+              Example: buy "Harry Potter"
             
-            4. search {book_name}
-               - Search for a book by name
+            • searchByName <book_name>
+              Search for a book by name
+              Example: searchByName "Harry Potter"
             
-            5. search {author_name}
-               - Search for all books by an author
+            • searchByAuthor <author_name>
+              Search for all books by an author
+              Example: searchByAuthor "J.K. Rowling"
             
-            6. search {create_date}
-               - Search for books created on a specific date
-               - Format: YYYY/MM/DD
+            • searchByDate <create_date>
+              Search for books created on a specific date (Format: YYYY/MM/DD)
+              Example: searchByDate 2024/01/15
             
-            7. getRemainingBooks
-               - Display all books with quantity > 0
+            • Remaining
+              Display all books with quantity > 0
             
-            8. exit
-               - Close the application
+            • exit
+              Close the application
             
             ========================================
+            Enter your command:
             """;
 }
